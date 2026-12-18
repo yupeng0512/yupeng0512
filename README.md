@@ -1,42 +1,28 @@
-# 于鹏 | Backend Engineer
+# Peng Yu（于鹏）
 
-Backend engineer focused on platform systems, high-volume batch workflows, and AI-native engineering loops.
+AI R&D @ MemTensor · since 2026.08
 
-I build backend systems that are measurable and operable, then turn repeated engineering judgment into reusable knowledge bases, rules, review workflows, and automation tools.
+模型记忆、智能体记忆、记忆评测、记忆插件与长程记忆；以及 LLM 评测、RL 环境、数据与 RL 流水线。
 
-## Start Here
+## Experience
 
-| Entry | Why It Matters |
-| --- | --- |
-| [Portfolio](https://yupeng0512.github.io) | Curated overview of my backend work, AI workflows, public projects, and engineering notes. |
-| [engineering-playbook](https://github.com/yupeng0512/engineering-playbook) | Personal engineering knowledge base for project rules, review checklists, reusable patterns, and decision records. |
-| [ai-auto-publisher](https://github.com/yupeng0512/ai-auto-publisher) | REST/MCP publishing middleware with task state, retries, deduplication, and API/Playwright adapters. |
-| [github-sentinel](https://github.com/yupeng0512/github-sentinel) | GitHub trend monitor for star-growth tracking, scheduled collection, dashboard review, and MCP integration. |
+**AI R&D, MemTensor** · 2026.08 – present
 
-## What I Build
+Model memory, agent memory, memory benchmarks, memory plugins, and long-horizon memory. Also LLM evaluation, RL environments, and data and RL pipelines.
 
-- Platform backend: batch execution, rule validation, result aggregation, caching, rate limiting, and observability.
-- AI engineering: project-level context, structured prompts, agent workflows, review rules, and staged verification.
-- Automation systems: information monitoring, publishing pipelines, content workflows, and personal engineering infrastructure.
+**Backend engineer, Tencent IEG** · 2024.05 – 2026.08
 
-## Selected Evidence
+High-concurrency platform and batch pipelines, observability, and TLOG Agent.
 
-| Project | Role in the System |
-| --- | --- |
-| [engineering-playbook](https://github.com/yupeng0512/engineering-playbook) | Turns repeated project decisions and review lessons into reusable engineering assets. |
-| [ai-auto-publisher](https://github.com/yupeng0512/ai-auto-publisher) | Provides the execution layer for multi-platform publishing workflows. |
-| [infohunter](https://github.com/yupeng0512/infohunter) | Collects, analyzes, and summarizes multi-source information signals. |
-| [ai-video-matrix](https://github.com/yupeng0512/ai-video-matrix) | Connects planning, media processing, queues, and publishing workers for video operations. |
-| [personal-card](https://github.com/yupeng0512/personal-card) | Converts scattered repositories, notes, and workflows into a browsable portfolio. |
+## Publication
 
-## Operating Principles
-
-- Code, tests, logs, metrics, and docs are the source of truth.
-- LLMs should work inside constrained workflows: selected context, explicit rules, verification gates, and human confirmation for risky actions.
-- Useful systems should be easy to explain, operate, and improve.
+Co-author of [MemT-1.0](https://huggingface.co/papers/2610.26825). Code: [MemTensor/MemT-1.0](https://github.com/MemTensor/MemT-1.0).
 
 ## Links
 
-- Portfolio: [yupeng0512.github.io](https://yupeng0512.github.io)
+- Website: [yupeng0512.github.io](https://yupeng0512.github.io)
+- X: [x.com/ypng286142](https://x.com/ypng286142)
+- Hugging Face: [huggingface.co/go0java0512](https://huggingface.co/go0java0512)
 - GitHub: [github.com/yupeng0512](https://github.com/yupeng0512)
-- Email: [yp13775738821@gmail.com](mailto:yp13775738821@gmail.com)
+
+![GitHub contribution snake](github-contribution-grid-snake.svg)
